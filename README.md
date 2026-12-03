@@ -85,7 +85,8 @@ Hotel-Booking-Analytics/
 5. Use SQLite to execute the SQL queries.
 
 ## 11. Project Links
+**GitHub Repository:** 
+https://github.com/Saatvik1905/Hotel-Booking-Analytics
 
-**GitHub Repository:** [Insert repository link]
-
-**Kaggle Notebook:** [Add after publishing the notebook]
+**Kaggle Notebook:** 
+https://www.kaggle.com/code/satviktickoo19/hotel-booking-demand-and-pricing-analysis?scriptVersionId=377739052
