@@ -46,6 +46,31 @@ How do booking conditions, hotel characteristics and customer segments influence
 - Multiple Linear Regression without Interaction
 - Multiple Linear Regression with Interaction
 - Model Comparison
+## 7. Regression Model Comparison
+
+Two multiple linear regression models were developed.
+
+| Metric | Without Interaction | With Interaction |
+|---|---:|---:|
+| R-squared | 0.3316 | 0.3347 |
+| Adjusted R-squared | 0.3313 | 0.3345 |
+| AIC | 913363.86 | 912949.33 |
+| RMSE | 44.9771 | 44.8701 |
+| MAE | 30.2810 | 30.1143 |
+
+The interaction model performed slightly better across the reported evaluation metrics.
+
+## 8. Analysis Outputs
+
+The outputs folder contains:
+- ADR distribution histogram
+- ADR by hotel type
+- ADR by market segment
+- Lead time versus ADR scatter plot
+- Correlation heatmap
+- Regression residual plot
+- Regression model comparison results
+- SQL query register
 
 ### SQL Analysis
 - Database and Table Creation
@@ -56,15 +81,15 @@ How do booking conditions, hotel characteristics and customer segments influence
 - INNER JOIN and LEFT JOIN
 - Business-related SQL Queries
 
-## 7. Main Findings
+## 9. Main Findings
 
 [Add your findings after reviewing your actual Python regression and SQL outputs. Write these in your own words.]
 
-## 8. Business Recommendations
+## 10. Business Recommendations
 
 [Add your three or more recommendations based on your analysis.]
 
-## 9. Repository Structure
+## 11. Repository Structure
 
 ```text
 Hotel-Booking-Analytics/
@@ -76,15 +101,15 @@ Hotel-Booking-Analytics/
 └── README.md
 ```
 
-## 10. How to Run
+## 12. How to Run
 
 1. Download or clone this repository.
-2. Open the Python notebook using Google Colab or Jupyter Notebook.
+2. Open the Python notebooks using Google Colab or Jupyter Notebook.
 3. Upload the cleaned dataset.
 4. Run the notebook cells sequentially.
 5. Use SQLite to execute the SQL queries.
 
-## 11. Project Links
+## 13. Project Links
 **GitHub Repository:** 
 https://github.com/Saatvik1905/Hotel-Booking-Analytics
 
