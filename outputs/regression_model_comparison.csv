@@ -1,0 +1,7 @@
+Metric,Model 1: Without interaction,Model 2: With lead_time x hotel interaction
+R-squared,0.3316,0.3347
+Adjusted R-squared,0.3313,0.3345
+AIC,913363.86,912949.33
+RMSE,44.9771,44.8701
+MAE,30.281,30.1143
+Observations,87395,87395
